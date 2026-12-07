@@ -1,71 +1,71 @@
-# Shivansh Tour & Travels Website
+<div align="center">
 
-A responsive website for Shivansh Tour & Travels, presenting taxi, cab, and tour services with contact and booking entry points.
+# Shivansh Tour & Travels
 
-## Website goals
+**Travel services & booking website**
 
-- Explain available taxi and outstation travel services
-- Help visitors contact the business by phone
-- Provide booking calls to action and WhatsApp booking requests
-- Present service information in a mobile-friendly layout
-- Provide search and social sharing metadata
+A mobile-friendly web experience for taxi, cab and outstation travel information and booking requests.
 
-Service descriptions, prices, availability, and contact details should be verified by the business before release.
+![React](https://img.shields.io/badge/React-2563EB?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-475569?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0D9488?style=flat-square)
+![Vitest](https://img.shields.io/badge/Vitest-64748B?style=flat-square)
 
-## Technology stack
+[Overview](#overview) · [Quick start](#quick-start) · [Configuration](#configuration) · [Deployment](#deployment)
 
-- React and TypeScript
-- Vite
-- Tailwind CSS and reusable UI components
-- React Router and Lucide icons
-- Vitest tests and ESLint
+</div>
 
-## Requirements
+---
 
-- Node.js
-- npm
+## Overview
 
-## Local development
+- Taxi, cab and outstation service information
+- Telephone and WhatsApp booking calls to action
+- Responsive layouts and search/social metadata
+
+## Quick start
+
+**Requirements:** Node.js · npm.
 
 ```bash
 git clone https://github.com/EllowDigital/ShivanshTourHub-IN.git
 cd ShivanshTourHub-IN
+git switch dev
 npm ci
 npm run dev
 ```
 
-Use the development URL shown in the terminal.
+Open the local development URL printed in the terminal.
 
-## Build and test
+## Developer commands
 
-```bash
-npm run build
-npm run lint
-npm run typecheck
-npm test
-npm run preview
-```
+| Command | Purpose |
+| :--- | :--- |
+| `npm run lint` | Lint source |
+| `npm run typecheck` | TypeScript validation |
+| `npm test` | Run tests |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview build |
 
-Check `package.json` for the current script definitions. Test the build on the same operating system and deployment environment used for release.
+See [package.json](package.json) for all scripts and dependencies. Work on `dev` and open a pull request into `main`.
 
-## WhatsApp booking links
+## Configuration
 
-When editing booking links:
+Encode WhatsApp messages using `encodeURIComponent`, use an international digits-only phone number, validate required fields and test links on desktop/mobile. Keep customer details and private credentials out of source code and logs; authorize and validate backend requests if added.
 
-- Encode the entire message with `encodeURIComponent` before placing it in a WhatsApp URL.
-- Use an international phone number with country code and digits only.
-- Validate missing fields before generating the message.
-- Test links on desktop and mobile, with both the WhatsApp app and WhatsApp Web when available.
-- Never include private customer information or booking details in public logs.
+## Deployment
 
-## Deployment and maintenance
+Confirm hosting settings, production domain, canonical URLs, contact numbers, booking links and current service/pricing information with the business. Preserve verification files and SEO tags.
 
-Use the project's configured hosting provider and verify the correct production domain, canonical URL, phone numbers, service information, and booking links before deployment. Keep metadata verification files and configured SEO tags intact unless there is a deliberate migration plan.
+## Contributing & license
 
-## Security and privacy
+Keep changes focused and include validation results. Follow [Contributing](CONTRIBUTING.md) and [Security](SECURITY.md); report vulnerabilities privately rather than exposing credentials or personal data.
 
-Do not place private API credentials in browser code. If booking forms are later connected to a backend, validate all input and protect customer information on the server. Report security concerns privately to the maintainer.
+See [LICENSE](LICENSE). Project-specific code, branding, copy and assets are not granted for open-source reuse unless expressly authorized by the rights holder. Third-party dependencies retain their own licenses.
 
-## License
+---
 
-See [LICENSE](LICENSE). Company branding, text, images, and project-specific code are not granted for open-source reuse unless the applicable rights holder provides written permission. Third-party components retain their own licenses.
+<div align="center">
+<sub>Developed by <a href="https://github.com/EllowDigital">EllowDigital</a> · <a href="https://github.com/EllowDigital/ShivanshTourHub-IN/issues">Project issues</a></sub>
+</div>
